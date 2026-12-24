@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/hao-og-mcp.png" alt="Hao Protocol — Remote Streamable HTTP MCP Server (34 Official Registries · 28 MCP Tools)" width="100%" />
+  <img src="./assets/hao-og-mcp.png" alt="Hao Protocol — Remote Streamable HTTP MCP Server (34 Official Registries · 31 MCP Tools)" width="100%" />
 </p>
 
-# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.14.0`)
+# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v4.5.0`)
 
 > **One Neutral Place to Verify What's Real.**  
 > Before an AI agent onboards, wires, contracts with, or cites a company, **Hao Protocol** verifies it directly against **34 authoritative global public registries** and seals every answer with an offline-verifiable **Ed25519 (`HAO-ATT-1`) cryptographic provenance receipt** *(not a qualified eIDAS signature)*.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://haoprotocol.com/mcp`
-- **Official MCP Registry ID:** [`com.haoprotocol/hao-protocol@2.14.0`](https://registry.modelcontextprotocol.io/v0.1/servers/com.haoprotocol%2Fhao-protocol/versions/latest)
+- **Official MCP Registry ID:** [`com.haoprotocol/hao-protocol@4.5.0`](https://registry.modelcontextprotocol.io/v0.1/servers/com.haoprotocol%2Fhao-protocol/versions/latest)
 - **Canonical Machine-Readable Pricing & Coverage:** `https://haoprotocol.com/.well-known/ai-pricing.json`
 - **Free 14-Day Client Console & API Key (No Card):** [haoprotocol.com/account](https://haoprotocol.com/account) · [Interactive AI & MCP Hub](https://haoprotocol.com/agents)
 - **Live Verification Portal & 1-Page Printable Proof Certificates:** [haoprotocol.com](https://haoprotocol.com) · [Sample PDF Proof](https://haoprotocol.com/certificate?vat=IE6388047V)
@@ -18,7 +18,7 @@
 
 ---
 
-## Global Official Coverage (34 Registries · 28 MCP Tools)
+## Global Official Coverage (34 Registries · 31 MCP Tools)
 
 | Region / Domain | Authoritative Official Sources |
 | :--- | :--- |
@@ -31,9 +31,9 @@
 
 ---
 
-## Complete Tool Catalog (28 MCP Tools · 27 Read-Only + Continuous Watchlist)
+## Complete Tool Catalog (31 MCP Tools · 30 Read-Only + Continuous Watchlist)
 
-All 27 read-only query tools declare MCP `readOnlyHint: true` and `idempotentHint: true` annotations so MCP clients can call them safely without destructive-action prompts.
+All 30 read-only query tools declare MCP `readOnlyHint: true` and `idempotentHint: true` annotations so MCP clients can call them safely without destructive-action prompts. (In addition to the 28 core corporate, sanctions, VAT, ownership, and regulatory tools below, 3 optional sealed-evidence ledger tools — `search_living_cases`, `get_case_study_dossier`, and `query_verified_knowledge_atoms` — are exposed on the same endpoint.)
 
 ### Flagship Discovery, 1-Call Dossier & Watchlist Monitoring
 | Tool | What It Answers | Cost / Tier |

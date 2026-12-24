@@ -1,7 +1,7 @@
 {
   "name": "hao-mcp",
-  "version": "2.9.0",
-  "description": "Official Remote MCP Server & zero-dependency stdio bridge for Hao Protocol — 30 official global registries, UK Companies House, EU VIES VAT, France BODACC insolvencies, EU TED procurement, Big-6 Zero-PII sanctions, 810K+ ICIJ offshore entities, GLEIF ownership, live US SEC filings, company watchlist webhooks & offline Ed25519 receipts.",
+  "version": "4.5.0",
+  "description": "Official Remote MCP Server & zero-dependency stdio bridge for Hao Protocol — 34 official global registries, 31 MCP tools (UK Companies House + Corporate PSCs, Switzerland Zefix, Singapore ACRA, Australia ABR, Canada ISED, EU VIES VAT, France BODACC insolvencies, EU TED procurement, Big-6 Zero-PII sanctions, 814K ICIJ offshore entities, GLEIF ownership, live US SEC filings, company watchlist webhooks) & offline Ed25519 receipts.",
   "type": "module",
   "bin": {
     "hao-mcp": "./bin/hao-mcp-bridge.mjs"
