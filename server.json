@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.haoprotocol/hao-protocol",
+  "title": "Hao Protocol",
+  "description": "Neutral proof rail: 26 official registries, EU VAT, Big-6 sanctions, ownership trees & SEC filings.",
+  "version": "2.6.2",
+  "websiteUrl": "https://haoprotocol.com",
+  "repository": {
+    "url": "https://github.com/haoprotocol/hao-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://haoprotocol.com/mcp"
+    }
+  ]
+}
