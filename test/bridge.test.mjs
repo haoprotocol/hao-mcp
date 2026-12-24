@@ -23,10 +23,11 @@ await new Promise((resolve) => proc.on("close", resolve));
 
 const lines = out.trim().split("\n").map((l) => JSON.parse(l));
 assert.equal(lines.length, 2, "expected 2 JSON-RPC responses");
-assert.ok(lines[0].result.tools.length >= 19, `expected >= 19 tools, got ${lines[0].result.tools.length}`);
-assert.equal(lines[0].result.tools.every((t) => t.annotations?.readOnlyHint === true), true, "all tools must carry readOnlyHint:true");
+assert.ok(lines[0].result.tools.length >= 24, `expected >= 24 tools, got ${lines[0].result.tools.length}`);
+const readOnlyCount = lines[0].result.tools.filter((t) => t.annotations?.readOnlyHint === true).length;
+assert.ok(readOnlyCount >= 23, `expected >= 23 readOnly tools, got ${readOnlyCount}`);
 const cov = JSON.parse(lines[1].result.content[0].text);
-assert.equal(cov.coverage.official_registries_connected, 26);
+assert.equal(cov.coverage.official_registries_connected, 30);
 console.log("PASS: stdio bridge verified live against https://haoprotocol.com/mcp", {
   tools: lines[0].result.tools.length,
   registries: cov.coverage.official_registries_connected,

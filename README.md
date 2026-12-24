@@ -1,10 +1,10 @@
-# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.8.0`)
+# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.9.0`)
 
 > **One Neutral Place to Verify What's Real.**  
-> Before an AI agent onboards, wires, contracts with, or cites a company, **Hao Protocol** verifies it directly against **26 authoritative global public registries** and seals every answer with an offline-verifiable **Ed25519 (`HAO-ATT-1`) cryptographic provenance receipt** *(not a qualified eIDAS signature)*.
+> Before an AI agent onboards, wires, contracts with, or cites a company, **Hao Protocol** verifies it directly against **30 authoritative global public registries** and seals every answer with an offline-verifiable **Ed25519 (`HAO-ATT-1`) cryptographic provenance receipt** *(not a qualified eIDAS signature)*.
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://haoprotocol.com/mcp`
-- **Official MCP Registry ID:** [`com.haoprotocol/hao-protocol@2.8.0`](https://registry.modelcontextprotocol.io/v0.1/servers/com.haoprotocol%2Fhao-protocol/versions/latest)
+- **Official MCP Registry ID:** [`com.haoprotocol/hao-protocol@2.9.0`](https://registry.modelcontextprotocol.io/v0.1/servers/com.haoprotocol%2Fhao-protocol/versions/latest)
 - **Canonical Machine-Readable Pricing & Coverage:** `https://haoprotocol.com/.well-known/ai-pricing.json`
 - **Live Verification Portal & 1-Page Printable Proof Certificates:** [haoprotocol.com](https://haoprotocol.com) · [Sample PDF Proof](https://haoprotocol.com/certificate?vat=IE6388047V)
 - **Offline Ed25519 Receipt Verifier (MIT, Zero Dependencies):** [github.com/haoprotocol/hao-verify](https://github.com/haoprotocol/hao-verify) · [Browser Verifier](https://haoprotocol.com/verify)
@@ -13,33 +13,38 @@
 
 ---
 
-## Global Official Coverage (26 Registries · 19 Read-Only Tools)
+## Global Official Coverage (30 Registries · 24 MCP Tools)
 
 | Region / Domain | Authoritative Official Sources |
 | :--- | :--- |
-| **Global Identity & Ownership** | **GLEIF Global LEI & Level-2 Ownership Trees** (Direct/Ultimate Parents & Subsidiaries across 200+ countries) · **World Bank & Cross-Debarred MDBs** (AfDB, ADB, IDB, EBRD — commercial firms only) |
+| **Global Identity, Ownership & Offshore Risk** | **GLEIF Global LEI & Level-2 Ownership Trees** (200+ countries) · **World Bank & Cross-Debarred MDBs** (AfDB, ADB, IDB, EBRD) · **ICIJ Offshore Leaks Corporate Entities** (810K+ entities across Panama/Pandora/Paradise/Bahamas Papers — ODbL 1.0, 0 private individuals) |
 | **Big-6 Zero-PII Sovereign Sanctions** | **US OFAC SDN** · **UN Security Council** · **UK FCDO** · **EU FSF** · **Swiss SECO** · **Canada GAC SEMA** *(strictly legal entities, firms, vessels & aircraft — 0 private individuals)* |
-| **Export Controls & Regulatory Alerts** | **US Trade ITA Consolidated Screening List** (BIS Entity List, UVL, MEU, SSI, CMIC) · **Hong Kong SFC Unlicensed/Suspicious Alerts** · **Twice-Daily Cryptographic Sanctions/Trade Diff Log** |
+| **Export Controls, Insolvency & Regulatory Alerts** | **US Trade ITA Consolidated Screening List** (BIS Entity List, UVL, MEU, SSI, CMIC) · **France DILA BODACC Insolvencies** (3.4M+ commercial court bankruptcies & liquidations, legal entities only) · **Hong Kong SFC Alerts** · **Twice-Daily Cryptographic Diff Log** |
 | **United States** | **US SEC EDGAR** (10,317 issuers + live `8-K`, `10-K`, `10-Q`, `20-F`, `Form D`, `S-1`) · **US FDIC Insured Banks** · **US IRS Form 990 Nonprofits** · **US Federal Register** |
-| **Europe (27 EU States + UK + CH + NO)** | **European Commission VIES Live 27-State VAT** · **EU ESMA MiCA** · **France INSEE/RNE** · **Norway Brreg** · **Finland PRH** · **Czech ARES** · **Estonia e-Business** · **Poland KRS** · **UK FCA & Bank of England** · **Swiss FINMA** |
+| **United Kingdom & Europe (27 EU + UK + CH + NO)** | **UK Companies House** (5.49M+ UK entities, Crown OGL v3.0) · **European Commission VIES 27-State VAT** · **EU TED Public Procurement Contracts** (27 EU states) · **EU ESMA MiCA** · **France INSEE/RNE** · **Norway Brreg** · **Finland PRH** · **Czech ARES** · **Estonia e-Business** · **Poland KRS** · **UK FCA & BoE** · **Swiss FINMA** |
 | **Middle East & Africa Financial Regulators** | **Dubai VARA** · **Central Bank of Nigeria (CBN)** · **Bank of Ghana (BoG)** · **SEC Ghana** · **South African Reserve Bank (SARB)** · **Central Bank of Kenya (CBK) & CMA KE** · **Bank of Tanzania (BoT)** |
 
 ---
 
-## Complete Tool Catalog (19 Read-Only, Idempotent MCP Tools)
+## Complete Tool Catalog (24 MCP Tools · 23 Read-Only + Continuous Watchlist)
 
-All 19 tools declare MCP `readOnlyHint: true` and `idempotentHint: true` annotations so MCP clients can call them safely without destructive-action prompts.
+All 23 read-only query tools declare MCP `readOnlyHint: true` and `idempotentHint: true` annotations so MCP clients can call them safely without destructive-action prompts.
 
-### Flagship Discovery & 1-Call Dossier
+### Flagship Discovery, 1-Call Dossier & Watchlist Monitoring
 | Tool | What It Answers | Cost / Tier |
 | :--- | :--- | :--- |
-| **`get_coverage_and_pricing`** | Lists all 26 connected official registries, jurisdiction coverage, tool routing guide, pricing, and billing trust rules. **Call first.** | **Always Free (No Key)** |
-| **`counterparty_due_diligence_report`** | **Complete global KYB dossier in 1 call & 1 Ed25519 receipt:** 26-registry identity & licensing + Big-6 Sanctions + US BIS + World Bank + HK SFC + optional EU VIES VAT + GLEIF Level-2 parent/subsidiary tree + US SEC EDGAR filings + D1 historical snapshots + 1-page printable PDF link. | Free discovery (10/day) · $0.03 x402 · SaaS |
+| **`get_coverage_and_pricing`** | Lists all 30 connected official registries, jurisdiction coverage, tool routing guide, pricing, and billing trust rules. **Call first.** | **Always Free (No Key)** |
+| **`counterparty_due_diligence_report`** | **Complete global KYB dossier in 1 call & 1 Ed25519 receipt:** 30-registry identity & licensing (incl. UK CH) + Big-6 Sanctions + US BIS + World Bank + HK SFC + France BODACC insolvency + ICIJ Offshore Leaks + EU TED public tenders + optional EU VIES VAT + GLEIF L2 ownership + US SEC EDGAR filings + D1 history + 1-page printable PDF link. | Free discovery (10/day) · $0.03 x402 · SaaS |
+| **`monitor_company`** | Continuous per-company compliance watchlist (`start`, `list`, `check_now`, `alerts`, `stop`) with SHA-256 baseline diffing and optional HMAC-SHA256 signed webhooks. | Free discovery · SaaS |
 
 ### Targeted Single-Purpose Verification Tools
 | Tool | What It Answers |
 | :--- | :--- |
-| `verify_licensed_entity` | Fast single-step entity existence, financial licensing, Big-6 sanctions, export-control & debarment screening across 26 registries. |
+| `verify_licensed_entity` | Fast single-step entity existence, financial licensing, UK CH, Big-6 sanctions, export-control & debarment screening across 30 registries. |
+| `verify_uk_company` | Direct live lookup against **UK Companies House** (5.49M+ entities, status, incorporation date, SIC codes, registered office). |
+| `check_france_insolvency` | Live **France BODACC** official commercial court bankruptcy, liquidation & redressement notices (strictly legal entities — 0 natural persons). |
+| `get_eu_public_contracts` | Live **EU TED** official European Union public procurement contracts and government tenders won across all 27 EU states. |
+| `screen_offshore_entities` | Screen 810,000+ offshore corporate entities from **ICIJ Offshore Leaks** (Panama/Pandora/Paradise/Bahamas Papers — corporate entities only, ODbL attribution). |
 | `verify_eu_vat` | Lightweight live 27-state European Commission VIES VAT lookup (validity, legal name, registered address). |
 | `get_corporate_ownership` | Multi-level **GLEIF Level-2** relationship tree (Direct Parent, Ultimate Parent & Direct Subsidiaries across 200+ countries). |
 | `get_sec_filings` | Live **US SEC EDGAR** material filings (`8-K`, `10-K`, `10-Q`, `20-F`, `Form D`, `S-1`) with direct `sec.gov` links. |
