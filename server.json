@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.haoprotocol/hao-protocol",
   "title": "Hao Protocol",
-  "description": "Neutral proof rail: 30 official registries, UK CH, EU VAT, BODACC, TED, Big-6 sanctions, ICIJ & SEC.",
-  "version": "2.13.0",
+  "description": "Neutral proof rail: 34 registries, UK PSCs, CH/SG/AU/CA, EU VAT, BODACC, TED, Big-6 & ICIJ.",
+  "version": "2.14.0",
   "websiteUrl": "https://haoprotocol.com",
   "repository": {
     "url": "https://github.com/haoprotocol/hao-mcp",
