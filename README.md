@@ -1,4 +1,4 @@
-# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.12.0`)
+# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.13.0`)
 
 > **One Neutral Place to Verify What's Real.**  
 > Before an AI agent onboards, wires, contracts with, or cites a company, **Hao Protocol** verifies it directly against **30 authoritative global public registries** and seals every answer with an offline-verifiable **Ed25519 (`HAO-ATT-1`) cryptographic provenance receipt** *(not a qualified eIDAS signature)*.
@@ -115,9 +115,8 @@ curl -s -X POST https://haoprotocol.com/mcp \
 ## Transparent Pricing & Buyer Trust Rules
 
 - **Free Discovery Tier:** `get_coverage_and_pricing`, `tools/list`, and `verify_attestation` are **always free**. Plus **10 free daily tool calls** with zero sign-up, instant browser lookups & printable 1-page PDF certificates, and a passwordless **14-day free Client Console & API key (500 calls, zero card required)** at [haoprotocol.com/account](https://haoprotocol.com/account).
-- **One-Time Credit Pack & Autonomous x402:** **$15 one-time Credit Pack** (500 calls, never expires) or **$0.03 USDC (Base)** per successful billable call via `x402` — zero monthly fee.
-- **Modular API & Watchlist Plans:** **Builder ($29/mo · 2,500 calls · 10 watchlists)** · **Business ($129/mo · 15,000 calls · 100 watchlists)** · **Enterprise ($399/mo · 100,000 calls · 1,000 watchlists)** covering all **24 MCP tools**, **30 official global registries**, and **859,865 edge-cached corporate & offshore entities**.
-- **Optional Paid External Data Credit Wallet:** Prepaid top-ups (**$25 / $50 / $100**, never expire) for closed paid registries billed at **wholesale + 10%** routing & Ed25519 sealing (or **BYOK at $0** Hao markup) — auto-refunded on provider error. Canonical JSON: `https://haoprotocol.com/.well-known/ai-pricing.json`.
+- **One Universal Prepaid Credit Balance (Zero Subscription):** Top up **$15**, **$50**, or **$100** (credits never expire) to pay **$0.03/call** across all 24 built-in MCP tools past free quota and **wholesale + 10%** on paid external registries (or **BYOK at $0** markup) — auto-refunded on errors or empty hits. Autonomous agents can also pay **$0.03 USDC (Base)** per call via `x402`.
+- **Optional Monthly Volume & Watchlist Plans:** **Builder ($29/mo · 2,500 calls · 10 watchlists)** · **Business ($129/mo · 15,000 calls · 100 watchlists)** · **Enterprise ($399/mo · 100,000 calls · 1,000 watchlists)** covering all **24 MCP tools**, **30 official global registries**, and **859,865 edge-cached corporate & offshore entities**, with seamless overflow to your Credit Balance. Canonical JSON: `https://haoprotocol.com/.well-known/ai-pricing.json`.
 - **Zero-Charge Trust Rules:** Failed calls and upstream timeouts are **never charged**. Empty/not-found hits are **never charged** on metered tiers. Identical queries repeated on the same UTC day are deduplicated and billed at most once.
 
 ---
