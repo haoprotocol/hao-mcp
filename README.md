@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/hao-og-mcp.png" alt="Hao Protocol — Remote Streamable HTTP MCP Server (34 Official Registries · 28 MCP Tools)" width="100%" />
+</p>
+
 # Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.14.0`)
 
 > **One Neutral Place to Verify What's Real.**  
