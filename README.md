@@ -1,4 +1,4 @@
-# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.9.0`)
+# Hao Protocol — Global KYB, Sanctions & Registry Verification MCP Server (`v2.11.0`)
 
 > **One Neutral Place to Verify What's Real.**  
 > Before an AI agent onboards, wires, contracts with, or cites a company, **Hao Protocol** verifies it directly against **30 authoritative global public registries** and seals every answer with an offline-verifiable **Ed25519 (`HAO-ATT-1`) cryptographic provenance receipt** *(not a qualified eIDAS signature)*.
@@ -6,6 +6,7 @@
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://haoprotocol.com/mcp`
 - **Official MCP Registry ID:** [`com.haoprotocol/hao-protocol@2.9.0`](https://registry.modelcontextprotocol.io/v0.1/servers/com.haoprotocol%2Fhao-protocol/versions/latest)
 - **Canonical Machine-Readable Pricing & Coverage:** `https://haoprotocol.com/.well-known/ai-pricing.json`
+- **Free 14-Day Client Console & API Key (No Card):** [haoprotocol.com/account](https://haoprotocol.com/account) · [Interactive AI & MCP Hub](https://haoprotocol.com/agents)
 - **Live Verification Portal & 1-Page Printable Proof Certificates:** [haoprotocol.com](https://haoprotocol.com) · [Sample PDF Proof](https://haoprotocol.com/certificate?vat=IE6388047V)
 - **Offline Ed25519 Receipt Verifier (MIT, Zero Dependencies):** [github.com/haoprotocol/hao-verify](https://github.com/haoprotocol/hao-verify) · [Browser Verifier](https://haoprotocol.com/verify)
 - **Public Verification Keys (JWKS & DNS TXT):** `https://haoprotocol.com/.well-known/hao-keys.json`
@@ -113,9 +114,9 @@ curl -s -X POST https://haoprotocol.com/mcp \
 
 ## Transparent Pricing & Buyer Trust Rules
 
-- **Free Discovery Tier:** `get_coverage_and_pricing`, `tools/list`, and `verify_attestation` are **always free**. Plus **10 free daily tool calls** with zero sign-up, instant browser lookups & printable 1-page PDF certificates, and a self-serve **14-day free trial key (500 calls, no card)** via `POST https://haoprotocol.com/v1/trial/request`.
+- **Free Discovery Tier:** `get_coverage_and_pricing`, `tools/list`, and `verify_attestation` are **always free**. Plus **10 free daily tool calls** with zero sign-up, instant browser lookups & printable 1-page PDF certificates, and a passwordless **14-day free Client Console & API key (500 calls, zero card required)** at [haoprotocol.com/account](https://haoprotocol.com/account).
 - **Autonomous Agent Pay-Per-Call (`x402`):** **$0.03 USDC (Base)** per successful billable call — no monthly minimum.
-- **Unified SaaS Plans:** **Starter ($99/mo)** · **Global ($249/mo)** · **Enterprise ($499/mo)** covering all 19 tools, 26 registries, and **0% markup** wholesale pass-through on metered external feeds — canonical machine-readable pricing at `https://haoprotocol.com/.well-known/ai-pricing.json`.
+- **Unified SaaS Plans:** **Starter ($99/mo)** · **Global ($249/mo)** · **Enterprise ($499/mo)** covering all **24 MCP tools**, **30 official global registries**, **859,865 edge-cached corporate & offshore entities**, continuous D1 watchlists, and **0% markup** wholesale pass-through on metered external feeds — canonical machine-readable pricing at `https://haoprotocol.com/.well-known/ai-pricing.json`.
 - **Zero-Charge Trust Rules:** Failed calls and upstream timeouts are **never charged**. Empty/not-found hits are **never charged** on metered tiers. Identical queries repeated on the same UTC day are deduplicated and billed at most once.
 
 ---
