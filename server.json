@@ -3,7 +3,7 @@
   "name": "com.haoprotocol/hao-protocol",
   "title": "Hao Protocol",
   "description": "Neutral proof rail: 26 official registries, EU VAT, Big-6 sanctions, ownership trees & SEC filings.",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "websiteUrl": "https://haoprotocol.com",
   "repository": {
     "url": "https://github.com/haoprotocol/hao-mcp",

@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "hao-protocol": {
+      "type": "http",
+      "url": "https://haoprotocol.com/mcp"
+    }
+  }
+}

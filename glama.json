@@ -1,0 +1,42 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "Hao Protocol — Global KYB, Sanctions & Registry Verification",
+  "description": "Neutral Proof Rail unifying 26 authoritative global public registries into 19 read-only Remote MCP tools with offline-verifiable Ed25519 (HAO-ATT-1) provenance receipts: 1-call counterparty_due_diligence_report, live 27-state EU VIES VAT, Big-6 Zero-PII Sovereign Sanctions (US OFAC, UN SC, UK FCDO, EU FSF, Swiss SECO, Canada GAC), US BIS Export Controls, World Bank & MDB cross-debarred firms, Hong Kong SFC alerts, GLEIF Level-2 corporate ownership trees (200+ countries), live US SEC EDGAR filings (8-K/10-K/Form D), 13 global financial regulators, and 1-page printable PDF Proof Certificates. Free discovery tier (10 calls/day + unlimited get_coverage_and_pricing), $0.03 USDC x402 pay-per-call, or $99–$499/mo SaaS plans. Zero charge on errors or empty hits; legal entities only (0 private individuals).",
+  "icon": "https://haoprotocol.com/favicon.svg",
+  "logo": "https://haoprotocol.com/favicon.svg",
+  "homepage": "https://haoprotocol.com",
+  "documentation": "https://haoprotocol.com/kyb-mcp-server",
+  "repository": "https://github.com/haoprotocol/hao-mcp",
+  "publisher": "Hao Protocol",
+  "license": "MIT",
+  "categories": [
+    "legal-and-compliance",
+    "government-data",
+    "finance",
+    "open-data",
+    "research-and-data",
+    "security-and-iam"
+  ],
+  "maintainers": [
+    "haoprotocol"
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://haoprotocol.com/mcp"
+    }
+  ],
+  "install": {
+    "command": "node",
+    "args": [
+      "bin/hao-mcp-bridge.mjs"
+    ]
+  },
+  "env": [
+    {
+      "name": "HAO_API_KEY",
+      "description": "Optional Hao Protocol API key for commercial SaaS plans ($99–$499/mo) or 14-day free trial (/v1/trial/request). Omit to use the free discovery tier (10 daily calls + unlimited get_coverage_and_pricing).",
+      "required": false
+    }
+  ]
+}

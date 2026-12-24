@@ -1,0 +1,60 @@
+{
+  "name": "Hao Protocol — Automated Supplier KYB & Sanctions Gate",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "hao-kyb-screen",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "webhook-trigger",
+      "name": "Incoming Supplier / Payee Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://haoprotocol.com/mcp",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type", "value": "application/json" },
+            { "name": "X-API-Key", "value": "={{ $env.HAO_API_KEY || '' }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"counterparty_due_diligence_report\",\n    \"arguments\": {\n      \"name\": \"{{ $json.body.company_name || $json.company_name }}\",\n      \"vat\": \"{{ $json.body.vat || '' }}\",\n      \"jurisdiction\": \"{{ $json.body.jurisdiction || '' }}\"\n    }\n  }\n}",
+        "options": {}
+      },
+      "id": "hao-mcp-call",
+      "name": "Hao Protocol Full KYB Dossier (MCP)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json;\nconst text = raw?.result?.content?.[0]?.text || '{}';\nconst report = JSON.parse(text);\nconst blocked = report.overall_verdict === 'CRITICAL_SANCTIONS_MATCH' || report.overall_verdict === 'WARNING_COMPLIANCE_FLAG';\nreturn [{\n  json: {\n    decision: blocked ? 'BLOCK_FOR_REVIEW' : 'PROCEED_WITH_PROOF',\n    overall_verdict: report.overall_verdict,\n    risk_flags: report.risk_flags || [],\n    printable_certificate_url: report.printable_certificate_url,\n    receipt_id: report.attestation?.payload?.receipt_id || null,\n    signature: report.attestation?.signature || null,\n    report\n  }\n}];"
+      },
+      "id": "parse-decision",
+      "name": "Fail-Closed Compliance Decision",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [760, 300]
+    }
+  ],
+  "connections": {
+    "Incoming Supplier / Payee Webhook": {
+      "main": [[{ "node": "Hao Protocol Full KYB Dossier (MCP)", "type": "main", "index": 0 }]]
+    },
+    "Hao Protocol Full KYB Dossier (MCP)": {
+      "main": [[{ "node": "Fail-Closed Compliance Decision", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

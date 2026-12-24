@@ -1,0 +1,37 @@
+{
+  "name": "hao-mcp",
+  "version": "2.8.0",
+  "description": "Official Remote MCP Server & zero-dependency stdio bridge for Hao Protocol — 26 official global registries, EU VIES VAT, Big-6 Zero-PII sanctions, GLEIF corporate ownership, live US SEC EDGAR filings & offline Ed25519 receipts.",
+  "type": "module",
+  "bin": {
+    "hao-mcp": "./bin/hao-mcp-bridge.mjs"
+  },
+  "scripts": {
+    "start": "node bin/hao-mcp-bridge.mjs",
+    "test": "node test/bridge.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "kyb",
+    "sanctions-screening",
+    "eu-vat",
+    "gleif",
+    "sec-edgar",
+    "ed25519",
+    "compliance",
+    "due-diligence",
+    "ai-agents"
+  ],
+  "homepage": "https://haoprotocol.com/kyb-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haoprotocol/hao-mcp.git"
+  },
+  "author": "Hao Protocol <support@haoprotocol.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
